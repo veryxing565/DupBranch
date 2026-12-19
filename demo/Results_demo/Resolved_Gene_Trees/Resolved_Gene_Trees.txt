@@ -1,0 +1,8 @@
+OG0000001: (((A_A1.p,B_B1.p)n2,(A_A2.p,B_B2.p)n3)n1,(A_A3.p,B_B3.p)n4)n0;
+OG0000002: ((A_A4.p,B_B4.p)n1,(A_A5.p,B_B5.p)n2)n0;
+OG0000003: ((A_A6.p,B_B6.p)n1,(A_A7.p,B_B7.p)n2)n0;
+OG0000004: ((A_A8.p,B_B8.p)n1,(A_A9.p,B_B9.p)n2)n0;
+OG0000005: ((A_A10.p,B_B10.p)n1,(A_A11.p,B_B11.p)n2)n0;
+OG0000006: ((A_A12.p,B_B12.p)n1,(A_A13.p,B_B13.p)n2)n0;
+OG0000007: ((A_A14.p,B_B14.p)n1,(A_A15.p,B_B15.p)n2)n0;
+OG0000008: ((A_A16.p,B_B16.p)n1,(A_A17.p,B_B17.p)n2)n0;

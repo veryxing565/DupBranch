@@ -1,0 +1,10 @@
+Orthogroup	Species Tree Node	Gene Tree Node	Support	Type	Genes 1	Genes 2
+OG0000001	N1	n0	1	Non-Terminal	A_A1.p, A_A2.p, B_B1.p, B_B2.p	A_A3.p, B_B3.p
+OG0000001	N1	n1	1	Non-Terminal	A_A1.p, B_B1.p	A_A2.p, B_B2.p
+OG0000002	N1	n0	1	Non-Terminal	A_A4.p, B_B4.p	A_A5.p, B_B5.p
+OG0000003	N1	n0	1	Non-Terminal	A_A6.p, B_B6.p	A_A7.p, B_B7.p
+OG0000004	N1	n0	1	Non-Terminal	A_A8.p, B_B8.p	A_A9.p, B_B9.p
+OG0000005	N1	n0	1	Non-Terminal	A_A10.p, B_B10.p	A_A11.p, B_B11.p
+OG0000006	N1	n0	1	Non-Terminal	A_A12.p, B_B12.p	A_A13.p, B_B13.p
+OG0000007	N1	n0	1	Non-Terminal	A_A14.p, B_B14.p	A_A15.p, B_B15.p
+OG0000008	N1	n0	1	Non-Terminal	A_A16.p, B_B16.p	A_A17.p, B_B17.p

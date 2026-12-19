@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupbranch"
+version = "1.0.0"
+license = {file = "LICENSE"}
+authors = [{name = "DupBranch contributors"}]
+description = "Shared branch-indexed duplication histories from reconciled gene trees"
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[project.scripts]
+dupbranch = "dupbranch.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["dupbranch"]
+
+
+[project.optional-dependencies]
+match = ["numpy>=1.22"]
+
+[project.urls]
+Homepage = "https://github.com/veryxing565/DupBranch"
+Issues = "https://github.com/veryxing565/DupBranch/issues"
